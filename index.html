@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#174a3a" />
+  <title>Setti Fadma Guides — Explorez les cascades</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Accueil">
+      <span class="brand-mark">SF</span>
+      <span><strong>Setti Fadma</strong><small>Guides locaux</small></span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="active" href="#guides">Trouver un guide</a>
+      <a href="#experience">Expériences</a>
+      <a href="#about">À propos</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="languageBtn" aria-label="Changer de langue">FR <span>⌄</span></button>
+      <button class="btn btn-outline" data-open="login">Se connecter</button>
+      <button class="btn btn-primary" data-open="signup">Devenir guide</button>
+      <button class="btn btn-primary" id="accountBtn" hidden>Mon compte</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <div class="eyebrow"><span></span> Vallée d'Ourika · Maroc</div>
+        <h1>Découvrez Setti Fadma<br/>avec ses <em>meilleurs guides</em></h1>
+        <p>Des excursions authentiques, des parcours à votre rythme et des rencontres locales inoubliables.</p>
+      </div>
+
+      <form class="search-panel" id="searchForm">
+        <label>
+          <span>Destination</span>
+          <div class="field"><span class="field-icon">⌖</span><input id="destination" value="Setti Fadma" /></div>
+        </label>
+        <label>
+          <span>Date</span>
+          <div class="field"><span class="field-icon">□</span><input id="date" type="date" /></div>
+        </label>
+        <label>
+          <span>Langue</span>
+          <div class="field"><span class="field-icon">Aa</span>
+            <select id="language">
+              <option value="">Toutes les langues</option>
+              <option>Français</option>
+              <option>Arabe</option>
+              <option>Anglais</option>
+              <option>Espagnol</option>
+              <option>Allemand</option>
+            </select>
+          </div>
+        </label>
+        <button class="search-btn" type="submit" aria-label="Rechercher">⌕</button>
+      </form>
+    </section>
+
+    <section class="guides-section" id="guides">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow green"><span></span> Rencontrez nos experts</div>
+          <h2>Nos guides disponibles</h2>
+        </div>
+        <div class="filter-actions">
+          <button class="filter-btn" id="filterBtn">☷ &nbsp; Filtres <b id="filterCount"></b></button>
+          <button class="sort-btn" id="sortBtn">Mieux notés <span>⌄</span></button>
+        </div>
+      </div>
+
+      <div class="guide-grid" id="guideGrid"></div>
+    </section>
+
+    <section class="experience" id="experience">
+      <div class="experience-image">
+        <div class="image-caption"><strong>7 cascades</strong><span>Un parcours naturel unique</span></div>
+      </div>
+      <div class="experience-copy">
+        <div class="eyebrow green"><span></span> Notre territoire</div>
+        <h2>Plus qu'une balade,<br/>une immersion</h2>
+        <p>Explorez les villages berbères, les sentiers des montagnes et les cascades entourées de verdure avec ceux qui connaissent chaque pierre du parcours.</p>
+        <div class="stats">
+          <div><strong>28+</strong><span>guides locaux</span></div>
+          <div><strong>4.9</strong><span>note moyenne</span></div>
+          <div><strong>1.2k</strong><span>voyageurs heureux</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="about" id="about">
+      <strong>Setti Fadma Guides</strong>
+      <p>Des rencontres locales, des parcours responsables et une découverte authentique de la vallée d'Ourika.</p>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Fermer">×</button>
+      <div id="modalContent"></div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
